@@ -56,7 +56,7 @@ dsh plugin --profile web add ./dsh-mimo-plugin
 
 ## 兼容性
 
-- DSH Core 0.2.x（`engines.dsh` 语义见 `package.json` 的 peerDependencies 范围）。
+- DSH Core 0.2.x–0.4.x（`engines.dsh` 语义见 `package.json` 的 peerDependencies 范围）。
 - Web 与 Desktop 共用同一 Host 侧实现；Web 的设置页/药丸/朗读按钮由 `dsh.client` 声明自动装载。
 - 语音输入依赖官方实验插件 `dsh-experimental-voice-input-bundle`；未安装时本插件的 ASR 来源不会出现，其余功能不受影响。
 
